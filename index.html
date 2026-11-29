@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CodeCraft Academy | Learn Web Development</title>
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+
+  <!-- ================= NAVIGATION BAR ================= -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow">
+    <div class="container">
+      <!-- Brand name -->
+      <a class="navbar-brand fw-bold fs-4" href="#">
+        <i class="bi bi-code-slash text-warning"></i> CodeCraft
+      </a>
+
+      <!-- Responsive toggle button -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+              data-bs-target="#mainNavbar" aria-controls="mainNavbar"
+              aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNavbar">
+        <!-- Navigation links -->
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#"><i class="bi bi-house-door"></i> Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="#courses"><i class="bi bi-journal-code"></i> Courses</a>
+          </li>
+
+          <!-- Dropdown menu -->
+          <li class="nav-item dropdown">
+            <a class="nav-link dropdown-toggle" href="#" role="button"
+               data-bs-toggle="dropdown" aria-expanded="false">
+              <i class="bi bi-grid"></i> Categories
+            </a>
+            <ul class="dropdown-menu">
+              <li><a class="dropdown-item" href="#"><i class="bi bi-filetype-html text-danger"></i> HTML</a></li>
+              <li><a class="dropdown-item" href="#"><i class="bi bi-filetype-css text-primary"></i> CSS &amp; Bootstrap</a></li>
+              <li><a class="dropdown-item" href="#"><i class="bi bi-filetype-js text-warning"></i> JavaScript</a></li>
+              <li><hr class="dropdown-divider"></li>
+              <li><a class="dropdown-item" href="#"><i class="bi bi-git"></i> Git &amp; GitHub</a></li>
+            </ul>
+          </li>
+
+          <li class="nav-item">
+            <a class="nav-link" href="#contact"><i class="bi bi-envelope"></i> Contact</a>
+          </li>
+        </ul>
+
+        <!-- Search bar -->
+        <form class="d-flex" role="search">
+          <input class="form-control me-2" type="search" placeholder="Search courses..." aria-label="Search">
+          <button class="btn btn-warning" type="submit"><i class="bi bi-search"></i></button>
+        </form>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ================= HEADER SECTION ================= -->
+  <header class="bg-primary text-white text-center py-5">
+    <div class="container py-lg-4">
+      <span class="badge bg-warning text-dark mb-3 px-3 py-2 fs-6">
+        <i class="bi bi-stars"></i> New courses every month
+      </span>
+      <h1 class="display-4 fw-bold">Learn to Build the Web</h1>
+      <p class="lead mx-auto col-lg-8 mb-4">
+        CodeCraft Academy offers beginner-friendly courses in HTML, CSS, Bootstrap and
+        JavaScript. Learn step by step, build real projects, and start your journey as a
+        web developer.
+      </p>
+      <a href="#courses" class="btn btn-light btn-lg fw-semibold me-2 mb-2">
+        <i class="bi bi-play-circle"></i> Get Started
+      </a>
+      <a href="#contact" class="btn btn-outline-light btn-lg mb-2">
+        <i class="bi bi-telephone"></i> Contact Us
+      </a>
+    </div>
+  </header>
+
+  <!-- ================= CARDS SECTION ================= -->
+  <main id="courses" class="container py-5">
+    <div class="text-center mb-5">
+      <h2 class="fw-bold text-dark">Our Popular Courses</h2>
+      <p class="text-muted fs-5">Pick a course and start learning today</p>
+    </div>
+
+    <!-- Responsive grid: 1 column on mobile, 2 on tablet, 3 on desktop -->
+    <div class="row g-4">
+
+      <!-- Card 1 -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="images/html.svg" class="card-img-top" alt="HTML course illustration">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title fw-bold text-danger">
+              <i class="bi bi-filetype-html"></i> HTML Fundamentals
+            </h5>
+            <p class="card-text text-secondary">
+              Learn the structure of web pages: headings, paragraphs, links, images,
+              lists, tables and forms.
+            </p>
+            <p class="small text-muted mb-3">
+              <i class="bi bi-clock"></i> 4 weeks &nbsp;|&nbsp; <i class="bi bi-bar-chart"></i> Beginner
+            </p>
+            <a href="#" class="btn btn-danger mt-auto">
+              <i class="bi bi-arrow-right-circle"></i> Enroll Now
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-12 col-md-6 col-lg-4">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="images/bootstrap.svg" class="card-img-top" alt="Bootstrap course illustration">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title fw-bold text-primary">
+              <i class="bi bi-bootstrap"></i> CSS &amp; Bootstrap
+            </h5>
+            <p class="card-text text-secondary">
+              Style your pages and make them responsive using CSS and the Bootstrap 5
+              grid, components and utility classes.
+            </p>
+            <p class="small text-muted mb-3">
+              <i class="bi bi-clock"></i> 5 weeks &nbsp;|&nbsp; <i class="bi bi-bar-chart"></i> Intermediate
+            </p>
+            <a href="#" class="btn btn-primary mt-auto">
+              <i class="bi bi-arrow-right-circle"></i> Enroll Now
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-12 col-md-12 col-lg-4">
+        <div class="card h-100 shadow-sm border-0">
+          <img src="images/javascript.svg" class="card-img-top" alt="JavaScript course illustration">
+          <div class="card-body d-flex flex-column">
+            <h5 class="card-title fw-bold text-warning">
+              <i class="bi bi-filetype-js"></i> JavaScript Basics
+            </h5>
+            <p class="card-text text-secondary">
+              Add interactivity to your websites with variables, functions, events and
+              DOM manipulation.
+            </p>
+            <p class="small text-muted mb-3">
+              <i class="bi bi-clock"></i> 6 weeks &nbsp;|&nbsp; <i class="bi bi-bar-chart"></i> Intermediate
+            </p>
+            <a href="#" class="btn btn-warning mt-auto fw-semibold">
+              <i class="bi bi-arrow-right-circle"></i> Enroll Now
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- ================= FOOTER SECTION ================= -->
+  <footer id="contact" class="bg-dark text-light pt-5 pb-3">
+    <div class="container">
+      <div class="row g-4">
+
+        <!-- About -->
+        <div class="col-12 col-md-4">
+          <h5 class="fw-bold text-warning"><i class="bi bi-code-slash"></i> CodeCraft</h5>
+          <p class="text-white-50">
+            A simple learning platform for students who want to master the basics of
+            modern web development.
+          </p>
+        </div>
+
+        <!-- Quick links -->
+        <div class="col-6 col-md-4">
+          <h5 class="fw-bold">Quick Links</h5>
+          <ul class="list-unstyled">
+            <li class="mb-1"><a href="#" class="text-white-50 text-decoration-none"><i class="bi bi-chevron-right"></i> Home</a></li>
+            <li class="mb-1"><a href="#courses" class="text-white-50 text-decoration-none"><i class="bi bi-chevron-right"></i> Courses</a></li>
+            <li class="mb-1"><a href="#contact" class="text-white-50 text-decoration-none"><i class="bi bi-chevron-right"></i> Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact details -->
+        <div class="col-6 col-md-4">
+          <h5 class="fw-bold">Contact Us</h5>
+          <ul class="list-unstyled text-white-50">
+            <li class="mb-1"><i class="bi bi-geo-alt-fill text-warning"></i> Kohat, KPK, Pakistan</li>
+            <li class="mb-1"><i class="bi bi-envelope-fill text-warning"></i> info@codecraft.com</li>
+            <li class="mb-1"><i class="bi bi-telephone-fill text-warning"></i> +92 300 1234567</li>
+          </ul>
+        </div>
+      </div>
+
+      <hr class="border-secondary">
+
+      <!-- Social links + copyright -->
+      <div class="d-flex flex-column flex-md-row justify-content-between align-items-center">
+        <p class="mb-2 mb-md-0 small text-white-50">&copy; 2026 CodeCraft Academy. All rights reserved.</p>
+        <div class="fs-4">
+          <a href="https://facebook.com" class="text-light me-3" aria-label="Facebook"><i class="bi bi-facebook"></i></a>
+          <a href="https://linkedin.com" class="text-light me-3" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+          <a href="https://instagram.com" class="text-light me-3" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+          <a href="https://github.com" class="text-light" aria-label="GitHub"><i class="bi bi-github"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap 5 JS (needed for dropdown and toggle button) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
